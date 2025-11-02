@@ -1,0 +1,106 @@
+### Estructura Básica en HTML
+
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMmXx - Ropa de Alta Gama</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>SMmXx</h1>
+        <nav>
+            <ul>
+                <li><a href="#coleccion">Colección</a></li>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h2>Bienvenido a SMmXx</h2>
+        <p>Descubre nuestra exclusiva colección de ropa de alta gama.</p>
+    </section>
+
+    <section id="coleccion">
+        <h2>Colección de Camisetas</h2>
+        <div class="producto">
+            <h3>Camiseta "Elegancia Casual"</h3>
+            <p>Material: 100% algodón orgánico</p>
+            <p>Precio: $120</p>
+        </div>
+        <div class="producto">
+            <h3>Camiseta "Arte Abstracto"</h3>
+            <p>Material: Mezcla de algodón y poliéster</p>
+            <p>Precio: $150</p>
+        </div>
+    </section>
+
+    <section id="sobre-nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>Historia de la marca y compromiso con la calidad.</p>
+    </section>
+
+    <section id="blog">
+        <h2>Blog</h2>
+        <p>Artículos sobre tendencias de moda.</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 SMmXx. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
+
+
+### Estilo Básico en CSS
+
+css
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+section {
+    padding: 20px;
+}
+
+.producto {
+    border: 1px solid #ccc;
+    margin: 10px 0;
+    padding: 10px;
+}
